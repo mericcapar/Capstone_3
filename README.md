@@ -4,7 +4,7 @@ Power BI report analyzing four years (2022–2025) of in-store and online sales 
 
 ## Links
 - **Power BI report:** [View report](https://app.powerbi.com/groups/me/reports/8eb301c1-03ad-450e-81c1-1686cd5db3ff/46f2283cc09c970cdb89?ctid=bbce5c37-f181-4d0c-9310-7f877336e1cf&experience=power-bi)
-- **Video presentation:** coming soon
+- **Video presentation:** [View video](https://youtu.be/MIftvGZ7cuw)
 
 ## Files
 | File | Description |
