@@ -3,7 +3,7 @@
 Power BI report analyzing four years (2022–2025) of in-store and online sales for EmporiUm, a virtual student bookstore. The report covers the **East region** (New York and Connecticut) and was built for the regional sales team.
 
 ## Links
-- **Power BI report:** [View report](https://app.powerbi.com/links/nlWBVEMWlN?ctid=bbce5c37-f181-4d0c-9310-7f877336e1cf&pbi_source=linkShare)
+- **Power BI report:** [View report]([https://app.powerbi.com/links/nlWBVEMWlN?ctid=bbce5c37-f181-4d0c-9310-7f877336e1cf&pbi_source=linkShare](https://app.powerbi.com/groups/me/reports/8eb301c1-03ad-450e-81c1-1686cd5db3ff/46f2283cc09c970cdb89?ctid=bbce5c37-f181-4d0c-9310-7f877336e1cf&experience=power-bi))
 - **Video presentation:** coming soon
 
 ## Files
