@@ -12,6 +12,7 @@ Power BI report analyzing four years (2022–2025) of in-store and online sales 
 | `Capar_capstone3.pbix` | Power BI report |
 | `Capar_capstone3_report.pdf` | PDF export of the report |
 | `data/` | Source data (Excel workbook and book list) |
+| `Capar_Capstone3_Presentation.pptx` | PowerPoint presentation |
 
 ## Data Cleaning (Power Query)
 - Fixed state abbreviations (NY, CT, MA, ME) so no stores were lost.
